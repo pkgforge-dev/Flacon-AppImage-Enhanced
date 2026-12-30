@@ -10,6 +10,7 @@ pacman -Syu --noconfirm \
     cmake         \
     faac          \
     kvantum       \
+    libebur128    \
     lxqt-qtplugin \
     mac           \
     opus-tools    \
